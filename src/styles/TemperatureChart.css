@@ -1,0 +1,47 @@
+.temperature-chart-wrapper {
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 0;
+}
+
+.chart-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: linear-gradient(135deg, #f8fafc 0%, #f3f4f6 100%);
+}
+
+.chart-header h3 {
+  font-size: 1.25rem;
+  margin: 0;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.chart-container {
+  padding: 2rem 1.5rem;
+  background: #ffffff;
+  position: relative;
+  min-height: 300px;
+}
+
+.chart-container canvas {
+  max-height: 300px;
+}
+
+@media (max-width: 768px) {
+  .chart-container {
+    padding: 1.5rem 1rem;
+    min-height: 250px;
+  }
+
+  .chart-header {
+    padding: 1rem;
+  }
+
+  .chart-header h3 {
+    font-size: 1.1rem;
+  }
+}
